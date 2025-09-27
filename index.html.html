@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanaffus IT School</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        header {
+            background-color: orange; /* Sabzi rangi */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        main {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .main-title {
+            font-size: 36px;
+            font-weight: bold;
+            color: orange;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tanaffus IT School</h1>
+        <p>Kelajagingizni biz bilan quring</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="showSection('home')">Bosh sahifa</a>
+        <a href="#" onclick="showSection('about')">Biz haqimizda</a>
+        <a href="#" onclick="showSection('services')">Xizmatlar</a>
+        <a href="#" onclick="showSection('contact')">Bog‘lanish</a>
+    </nav>
+
+    <main>
+        <div id="home" class="section active">
+            <p class="main-title">Tanaffus IT School Rasmiy Sahifasi</p>
+        </div>
+
+        <div id="about" class="section">
+            <h2>Biz haqimizda</h2>
+            <p>Tanaffus IT School o‘quv markazi 2017-yilda birinchi marotaba ochilgan va hozirgi kungacha 10,000 dan ortiq o‘quvchilarni o‘qitganmiz. Ular orasida Prezident maktablari, Alxorazmiy maktablari, shuningdek, chet el universitetlarida full grand yutgan o‘quvchilarimiz ham tahsil olmoqda.</p>
+        </div>
+
+        <div id="services" class="section">
+            <h2>Xizmatlar</h2>
+            <p>Bizda quyidagi kurslar mavjud:</p>
+            <ul>
+                <li>Ingliz tili (IELTS, CEFR)</li>
+                <li>Matematika</li>
+                <li>Prezident maktablariga tayyorlov</li>
+                <li>Alxorazmiy maktablariga tayyorlov</li>
+                <li>Zamonaviy kasblardan biri – SMM kurslari</li>
+            </ul>
+        </div>
+
+        <div id="contact" class="section">
+            <h2>Bog‘lanish</h2>
+            <p>Telefon raqam: <strong>+998 90 785 96 85</strong></p>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Tanaffus IT School. Barcha huquqlar himoyalangan.
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
